@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Chirag Communication Online logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#168CFF"/>
+      <stop offset="1" stop-color="#36E0F4"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#07111F" stroke="url(#g)" stroke-width="4"/>
+  <rect x="40" y="22" width="48" height="84" rx="10" fill="none" stroke="url(#g)" stroke-width="6"/>
+  <line x1="56" y1="31" x2="72" y2="31" stroke="#36E0F4" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="64" cy="94" r="4" fill="#36E0F4"/>
+  <path d="M64 46c-7 8-10 13-10 18a10 10 0 0 0 20 0c0-5-3-10-10-18z" fill="url(#g)"/>
+  <path d="M64 58c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8z" fill="#F4F8FF"/>
+</svg>
